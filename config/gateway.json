@@ -6,5 +6,5 @@
     "status": "/api/v1/status"
   },
   "timeout": 3000,
-  "auth_mode": "standard"
+  "auth_mode": "jwt-mock-secret-2500018"
 }
