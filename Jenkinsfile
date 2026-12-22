@@ -27,7 +27,7 @@ pipeline {
                   -Dsonar.projectKey=${SONAR_PROJECT_KEY} \
                   -Dsonar.sources=. \
                   -Dsonar.host.url=${SONAR_HOST} \
-                  -Dsonar.login=<YOUR_SONAR_TOKEN>
+                  -Dsonar.login=sqp_79c471675d6cfe216eaff5992e71ee594149116f
                 """
             }
         }
@@ -35,7 +35,7 @@ pipeline {
             steps {
                 script {
                     def status = sh(
-                        script: "curl -s -u <YOUR_SONAR_TOKEN>: '${SONAR_HOST}/api/qualitygates/project_status?projectKey=${SONAR_PROJECT_KEY}' | python3 -c \"import sys, json; print(json.load(sys.stdin)['projectStatus']['status'])\"",
+                        script: "curl -s -u sqp_79c471675d6cfe216eaff5992e71ee594149116f: '${SONAR_HOST}/api/qualitygates/project_status?projectKey=${SONAR_PROJECT_KEY}' | python3 -c \"import sys, json; print(json.load(sys.stdin)['projectStatus']['status'])\"",
                         returnStdout: true
                     ).trim()
                     echo "Quality Gate Status: ${status}"
