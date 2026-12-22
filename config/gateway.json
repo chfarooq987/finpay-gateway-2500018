@@ -1,0 +1,10 @@
+{
+  "student": "Farooq",
+  "service": "finpay-gateway-2500018",
+  "endpoints": {
+    "pay": "/api/v1/pay",
+    "status": "/api/v1/status"
+  },
+  "timeout": 3000,
+  "auth_mode": "standard"
+}
