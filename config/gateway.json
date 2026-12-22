@@ -5,6 +5,6 @@
     "pay": "/api/v1/pay",
     "status": "/api/v1/status"
   },
-  "timeout": 3000,
-  "auth_mode": "standard"
+  "timeout": 5000,
+  "auth_mode": "strict-timeout"
 }
